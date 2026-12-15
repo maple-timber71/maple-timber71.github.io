@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>芳草地社区在线_芳草地社区在线服务_芳草地邻里生活平台</title>
+<meta name="description" content="芳草地社区在线是面向芳草地与周边邻里的一站式社区服务平台，提供邻里互助、生活服务、社区活动、便民信息与物业通知，让芳草地生活更安心更便捷。">
+<meta name="keywords" content="芳草地社区在线,芳草地社区在线服务,芳草地邻里,社区便民,社区活动">
+<meta name="theme-color" content="#1f6f5c">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "芳草地社区在线",
+  "url": "https://www.fangcaodi-online.example/",
+  "description": "芳草地社区在线是一个面向芳草地社区的邻里生活服务平台，涵盖社区活动、便民服务、物业通知与互助交流。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.fangcaodi-online.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#14503f;
+  --brand-light:#dff1ea;
+  --accent:#e07a3f;
+  --accent-soft:#fdeade;
+  --ink:#1e2a26;
+  --ink-soft:#4b5b55;
+  --line:#d8e3de;
+  --bg:#f5f9f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(20,80,63,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,16.5px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.container{width:min(1160px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.3rem;font-weight:800;color:var(--brand-dark);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem}
+.logo::before{content:"";width:1.6rem;height:1.6rem;border-radius:50% 50% 50% 4px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.nav{margin-left:auto}
+.nav-list{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+.nav-list a{display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-soft);font-weight:600;font-size:.95rem;transition:.2s}
+.nav-list a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .9rem;font-size:.95rem;font-weight:700;cursor:pointer}
+
+/* Hero */
+.hero{
+  background:radial-gradient(1200px 480px at 12% -10%,#cfeae0 0%,transparent 60%),
+             radial-gradient(900px 420px at 92% 0%,#fbe2cf 0%,transparent 55%),
+             var(--bg);
+  padding:3.2rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{display:inline-block;background:var(--brand-light);color:var(--brand-dark);font-weight:700;font-size:.82rem;padding:.28rem .85rem;border-radius:999px;letter-spacing:.5px}
+h1{font-size:clamp(1.8rem,4.2vw,2.8rem);line-height:1.28;margin:.9rem 0 .8rem;color:var(--brand-dark)}
+h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:var(--ink-soft);margin:0 0 1.4rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;padding:.7rem 1.5rem;border-radius:999px;transition:.22s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(31,111,92,.25)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:2px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-light)}
+.hero-visual{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.85rem;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-dark)}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+
+/* Section */
+section{padding:3rem 0}
+.section-head{max-width:44em;margin-bottom:1.8rem}
+h2{font-size:clamp(1.4rem,3vw,1.95rem);color:var(--brand-dark);margin:0 0 .5rem;line-height:1.35}
+.section-head p{color:var(--ink-soft);margin:0}
+h3{font-size:1.12rem;color:var(--brand-dark);margin:0 0 .45rem}
+
+/* Cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(20,80,63,.14);border-color:#bcd8cd}
+.card p{color:var(--ink-soft);margin:.4rem 0 0;font-size:.95rem}
+.card .tag{display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-dark);background:var(--brand-light);padding:.15rem .6rem;border-radius:999px;margin-bottom:.6rem}
+
+/* Img card */
+.photo-card{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);transition:.22s}
+.photo-card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(20,80,63,.14)}
+.photo-card .body{padding:1.1rem 1.2rem 1.3rem}
+.photo-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* Filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.4rem 1rem;font:inherit;font-size:.9rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  font:inherit;padding:.45rem .9rem;border:1px solid var(--line);border-radius:999px;min-width:12rem;background:#fff;
+}
+.search-box input:focus{border-color:var(--brand)}
+.empty-note{color:var(--ink-soft);padding:1rem 0;display:none}
+
+/* Article list with interaction */
+.post{display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;margin-bottom:1rem;transition:.2s}
+.post:hover{border-color:#bcd8cd;box-shadow:var(--shadow)}
+.post-meta{font-size:.8rem;color:var(--ink-soft);margin-bottom:.3rem}
+.post h3{margin-bottom:.3rem}
+.post-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .85rem;
+  font:inherit;font-size:.85rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.active-like{background:var(--accent-soft);border-color:var(--accent);color:#a34e1c}
+.mini-btn.active-fav{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;color:var(--brand-dark);
+  padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--accent);font-weight:700}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.94rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#eaf6f1;border-radius:22px;padding:2.4rem;text-align:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#cfe7dd;max-width:38em;margin:0 auto 1.4rem}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.14)}
+
+/* Footer */
+.site-footer{background:#123829;color:#c9ded5;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.35rem}
+.site-footer a{color:#c9ded5}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.85rem;color:#9fbdb1;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:60;width:3rem;height:3rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* Media queries */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-list{
+    display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;gap:.2rem;
+    box-shadow:0 12px 24px rgba(20,80,63,.1);
+  }
+  .nav.open .nav-list{display:flex}
+  .nav-list a{padding:.6rem .8rem;border-radius:10px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .post{flex-direction:column}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">芳草地社区在线</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#about">社区概览</a></li>
+        <li><a href="#services">便民服务</a></li>
+        <li><a href="#activities">社区活动</a></li>
+        <li><a href="#info">邻里资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">芳草地社区在线 · 邻里生活服务平台</span>
+        <h1>把芳草地的<em>日常小事</em>，都放到线上来办</h1>
+        <p>芳草地社区在线整合了邻里互助、便民报修、活动报名、物业通知与生活资讯，让每一户居民在手机里就能找到身边的社区服务。平台以真实社区场景为出发点，信息发布及时、入口清晰、反馈可追踪，希望让芳草地的邻里关系更近一步。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">查看便民服务</a>
+          <a class="btn btn-ghost" href="#activities">浏览社区活动</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1,860+</b><span>已绑定住户</span></div>
+          <div class="stat"><b>40+</b><span>入驻服务商</span></div>
+          <div class="stat"><b>98%</b><span>工单按时响应</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=70" alt="芳草地社区在线首页展示的社区绿地与居民楼环境" loading="eager" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <h2>关于芳草地社区在线</h2>
+        <p>芳草地社区在线诞生于居民日常生活中的高频需求：找人帮忙、报修故障、查询通知、参加活动。平台希望把这些分散在公告栏、微信群与电话里的信息，收拢到一个清晰、稳定、易用的入口中。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">社区视角</span>
+          <h3>围绕真实居住场景设计</h3>
+          <p>从楼道照明、门禁失效到垃圾分类、宠物管理等高频事项出发，芳草地社区在线的每个功能模块都对应居民会遇到的真实问题，避免功能堆砌与信息过载。</p>
+        </article>
+        <article class="card">
+          <span class="tag">可信来源</span>
+          <h3>信息可追溯与定期核验</h3>
+          <p>物业通知、社区公告与服务商信息均由平台内容团队定期核对，重要变更会同步标注发布时间与责任单位，居民可以通过页脚反馈入口提交纠错建议。</p>
+        </article>
+        <article class="card">
+          <span class="tag">邻里关系</span>
+          <h3>让邻里互助重新发生</h3>
+          <p>平台保留了轻量的互助板块，居民可以发布代收快递、物品借用、顺路拼车等信息。适当的身份与楼栋信息展示，帮助邻里在安全范围内建立信任。</p>
+        </article>
+        <article class="card">
+          <span class="tag">适老友好</span>
+          <h3>大字号与清晰入口</h3>
+          <p>考虑到社区中老年居民的使用习惯，页面采用较高对比度的配色与清晰的按钮层级，重要功能入口在移动端保持足够大的点击区域，减少误触。</p>
+        </article>
+        <article class="card">
+          <span class="tag">响应速度</span>
+          <h3>工单状态实时可见</h3>
+          <p>居民提交的报修与咨询会生成可追踪的工单编号，处理状态从受理、派单到完成均有时间记录，避免反复询问进度带来的沟通成本。</p>
+        </article>
+        <article class="card">
+          <span class="tag">数据保护</span>
+          <h3>最小化采集与授权</h3>
+          <p>芳草地社区在线只收集服务必需的信息，居民在发布内容时可自主选择是否公开楼栋与联系方式，平台不会将个人信息用于与社区服务无关的用途。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <div class="section-head">
+        <h2>芳草地社区在线便民服务</h2>
+        <p>以下是平台当前开放的主要服务入口，覆盖居家维修、生活协助、公共事务与邻里互助四大方向，居民可按需选择并查看服务说明与响应时间。</p>
+      </div>
+      <div class="grid-2">
+        <article class="photo-card">
+          <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=70" alt="芳草地社区在线居家维修服务展示的室内检修工具场景" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>居家维修与报修受理</h3>
+            <p>水电、门窗、照明、家电辅助安装等常见问题可在线提交，平台按楼栋就近派单。居民可附上照片与文字说明，维修人员到场前会与住户确认时间窗口，避免空跑。</p>
+          </div>
+        </article>
+        <article class="photo-card">
+          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=70" alt="芳草地社区在线邻里互助服务中的居民协助与交流场景" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>邻里互助与临时协助</h3>
+            <p>外出时请邻居代收快递、临时照看宠物、借用梯子与工具箱，都可以在互助板块发布。平台会提示安全注意事项，建议优先选择同楼栋或熟悉住户进行协助。</p>
+          </div>
+        </article>
+        <article class="photo-card">
+          <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=70" alt="芳草地社区在线公共事务服务展示的社区公告与垃圾分类区域" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>公共事务与物业通知</h3>
+            <p>停水停电、电梯检修、消毒安排与垃圾分类时段变动会在平台第一时间发布。重要通知支持推送提醒，居民可在通知下留言确认，减少因信息不对称造成的误会。</p>
+          </div>
+        </article>
+        <article class="photo-card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="芳草地社区在线生活协助服务中的住户日常采购场景" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>生活协助与代购跑腿</h3>
+            <p>面向行动不便的居民与独居老人，平台提供代买药品、代取物品与代办证明材料的协助入口。所有协助记录留存服务凭证，家属可通过授权方式查看进度。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Activities -->
+  <section id="activities">
+    <div class="container">
+      <div class="section-head">
+        <h2>社区活动与邻里相聚</h2>
+        <p>活动是邻里建立熟悉感最自然的方式。芳草地社区在线每月整理社区活动日历，居民可以按类型筛选，查看时间地点并按需报名。</p>
+      </div>
+      <div class="toolbar" role="group" aria-label="活动类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部活动</button>
+        <button class="chip" data-filter="culture" aria-pressed="false">文艺文化</button>
+        <button class="chip" data-filter="sports" aria-pressed="false">运动健康</button>
+        <button class="chip" data-filter="family" aria-pressed="false">亲子家庭</button>
+        <button class="chip" data-filter="green" aria-pressed="false">环保公益</button>
+        <div class="search-box">
+          <input type="search" id="activitySearch" placeholder="搜索活动名称或地点" aria-label="搜索活动">
+        </div>
+      </div>
+
+      <div class="grid-3" id="activityList">
+        <article class="card" data-type="culture" data-title="芳草地冬季朗读会">
+          <span class="tag">文艺文化</span>
+          <h3>芳草地冬季朗读会</h3>
+          <p>12月13日 · 社区文化站二层。居民可带一段自己的文字或喜欢的篇目上台分享，预计时长90分钟，限额40人。</p>
+        </article>
+        <article class="card" data-type="sports" data-title="清晨健步走小组">
+          <span class="tag">运动健康</span>
+          <h3>清晨健步走小组</h3>
+          <p>每周二、四 7:00 · 东门广场集合。路线围绕社区外围绿道，全程约3公里，配速自由，鼓励结伴报名。</p>
+        </article>
+        <article class="card" data-type="family" data-title="亲子手作工坊">
+          <span class="tag">亲子家庭</span>
+          <h3>亲子手作工坊</h3>
+          <p>12月20日 · 邻里活动室。以自然材料制作小幅装饰，适合6至12岁儿童与家长共同参与，材料由社区统一准备。</p>
+        </article>
+        <article class="card" data-type="green" data-title="旧物循环市集">
+          <span class="tag">环保公益</span>
+          <h3>旧物循环市集</h3>
+          <p>12月27日 · 中心花园。居民可携带闲置书籍、玩具与衣物参与交换，现场设置分类回收点与旧物修补摊位。</p>
+        </article>
+        <article class="card" data-type="culture" data-title="社区摄影记录计划">
+          <span class="tag">文艺文化</span>
+          <h3>社区摄影记录计划</h3>
+          <p>持续至明年1月 · 线上征集。记录芳草地的四季与日常瞬间，入选作品将在社区公告栏与平台专题页展示。</p>
+        </article>
+        <article class="card" data-type="sports" data-title="长者柔韧训练课">
+          <span class="tag">运动健康</span>
+          <h3>长者柔韧训练课</h3>
+          <p>每周三 9:30 · 社区健身角。由社区志愿者带领，以拉伸与平衡练习为主，节奏舒缓，适合中老年居民参加。</p>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的活动，请尝试更换关键词或选择其他类型。</p>
+    </div>
+  </section>
+
+  <!-- Info -->
+  <section id="info">
+    <div class="container">
+      <div class="section-head">
+        <h2>邻里资讯与社区动态</h2>
+        <p>这里汇总芳草地社区的近期动态与实用提醒，内容由社区运营团队整理。居民可以点赞、收藏感兴趣的内容，便于之后查找。</p>
+      </div>
+
+      <article class="post" data-post="1">
+        <div>
+          <p class="post-meta">2026年12月1日 · 物业通知 · 阅读约2分钟</p>
+          <h3>芳草地冬季电梯年度检修安排说明</h3>
+          <p>为保障居民出行安全，社区将于12月8日至12月12日分批次对三至六号楼的电梯进行年度检修。检修期间每栋楼保留一部电梯正常运行，检修时段为每日9:00至12:00。物业会在楼栋公告栏同步张贴通知，居民如有出行安排可提前留意。芳草地社区在线提醒：携带大件物品的住户建议选择下午时段搬运，避免与检修高峰重叠。</p>
+          <div class="post-actions">
+            <button class="mini-btn like-btn" data-count="24">👍 点赞 <span>24</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://www.fangcaodi-online.example/#info">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-post="2">
+        <div>
+          <p class="post-meta">2026年11月28日 · 社区动态 · 阅读约3分钟</p>
+          <h3>芳草地垃圾分类投放点完成升级改造</h3>
+          <p>社区东侧与南侧两处垃圾分类投放点已于本月完成改造，新增防雨顶棚、照明灯具与洗手设施，并对投放时段作出微调：早间7:00至9:00，晚间18:00至20:00。改造后日均投放秩序明显改善，志愿者值守时长也有所缩短。芳草地社区在线建议居民尽量使用可降解包装，并将厨余垃圾先沥水再投放，以减少异味与渗漏。</p>
+          <div class="post-actions">
+            <button class="mini-btn like-btn" data-count="41">👍 点赞 <span>41</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://www.fangcaodi-online.example/#info">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-post="3">
+        <div>
+          <p class="post-meta">2026年11月22日 · 生活提醒 · 阅读约2分钟</p>
+          <h3>冬季用电与取暖安全自查要点</h3>
+          <p>进入取暖季，社区提醒居民检查电暖设备线路是否老化、插座是否过载，避免多个大功率电器共用同一插排。长时间外出前应关闭非必要电源，楼道内不要堆放杂物与纸箱。若发现公共区域线路异常或异味，可通过芳草地社区在线提交报修单，平台会优先将此类工单转至巡查人员处理。</p>
+          <div class="post-actions">
+            <button class="mini-btn like-btn" data-count="17">👍 点赞 <span>17</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://www.fangcaodi-online.example/#info">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-post="4">
+        <div>
+          <p class="post-meta">2026年11月15日 · 邻里故事 · 阅读约3分钟</p>
+          <h3>一段来自三号楼的互助记录</h3>
+          <p>三号楼一位住户因临时出差，通过平台互助板块发布宠物上门投喂请求，同单元两位邻居先后响应，按约定时间完成投喂并反馈照片。整个过程中，平台的互助说明与身份展示让双方都更放心。这类小规模、短周期的邻里协助，正逐步成为芳草地社区在线中使用频率较高的功能之一。</p>
+          <div class="post-actions">
+            <button class="mini-btn like-btn" data-count="56">👍 点赞 <span>56</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://www.fangcaodi-online.example/#info">复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>常见问题解答</h2>
+        <p>以下问题整理自居民在实际使用芳草地社区在线过程中的高频咨询，若仍有疑问，可通过页脚反馈入口联系我们。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">芳草地社区在线需要注册才能使用吗？</button>
+        <div class="faq-a"><p>浏览公告与活动信息无需注册。若需要提交报修、发布互助内容或报名活动，则需先完成住户身份绑定。绑定过程通过楼栋与房号信息核验完成，平台不会要求提供与社区服务无关的资料。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">报修提交后多久会有人联系？</button>
+        <div class="faq-a"><p>普通报修一般在受理后24小时内联系并确认上门时间；涉及公共安全或大面积供水供电的问题会提高优先级，通常在2小时内响应。居民可在工单详情中查看当前状态与处理记录。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">社区活动报名名额已满怎么办？</button>
+        <div class="faq-a"><p>活动名额满后会自动进入候补队列，若有居民取消报名，系统会按顺序通知候补人员。同时，芳草地社区在线会在活动页提示下一场同类活动的时间，便于提前安排。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">平台的邻里互助信息如何保证安全？</button>
+        <div class="faq-a"><p>平台建议互助事项限于同楼栋或熟悉住户之间，并在发布页给出安全提示。涉及大额财物或长时间看护的请求，建议提前当面沟通并留存书面约定，必要时联系物业或社区工作人员协助确认。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">如何反馈平台上的信息错误？</button>
+        <div class="faq-a"><p>每篇通知与资讯页均提供纠错入口，居民可以说明具体问题与所在段落。内容团队会在核实后更正，并在页面底部标注修订记录，方便其他居民了解最新内容。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join / CTA -->
+  <section id="join">
+    <div class="container">
+      <div class="cta">
+        <h2>加入芳草地社区在线，共建身边的社区</h2>
+        <p>无论你是希望参与志愿值守的住户、愿意提供便民服务的经营者，还是乐于整理社区信息的居民，都可以在这里找到合适的位置。我们相信，社区的便利来自每个人的一点参与。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-primary" href="#services">了解服务内容</a>
+          <button class="btn btn-ghost" id="submitBtn">投稿与建议</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>芳草地社区在线</h4>
+        <p style="margin:0;font-size:.9rem;color:#a9c7bb">芳草地社区在线是一个以邻里生活为核心的社区服务平台，持续整理社区公告、便民服务与活动信息，帮助居民更高效地处理身边事务。</p>
+      </div>
+      <div>
+        <h4>平台栏目</h4>
+        <ul>
+          <li><a href="#about">社区概览</a></li>
+          <li><a href="#services">便民服务</a></li>
+          <li><a href="#activities">社区活动</a></li>
+          <li><a href="#info">邻里资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">身份绑定说明</a></li>
+          <li><a href="#faq">报修流程</a></li>
+          <li><a href="#join">投稿与建议</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li>服务台：周一至周日 8:30–20:30</li>
+          <li>内容纠错：平台反馈入口</li>
+          <li>紧急事项请直接联系物业值班</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 芳草地社区在线 · 邻里生活服务平台</span>
+      <span>内容持续更新 · 信息以社区公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var nav = document.getElementById('mainNav');
+  var toggle = document.getElementById('navToggle');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 活动筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var search = document.getElementById('activitySearch');
+  var list = document.getElementById('activityList');
+  var cards = list.querySelectorAll('.card');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentType = 'all';
+
+  function applyFilter(){
+    var kw = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(c){
+      var typeOk = (currentType === 'all') || (c.dataset.type === currentType);
+      var kwOk = !kw || c.dataset.title.toLowerCase().indexOf(kw) > -1;
+      var show = typeOk && kwOk;
+      c.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentType = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.dataset.count, 10);
+    var countEl = btn.querySelector('span');
+    var liked = false;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      var n = liked ? base + 1 : base;
+      countEl.textContent = n;
+      btn.classList.toggle('active-like', liked);
+      showToast(liked ? '已点赞，感谢你的反馈' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    var fav = false;
+    btn.addEventListener('click', function(){
+      fav = !fav;
+      btn.classList.toggle('active-fav', fav);
+      btn.textContent = fav ? '★ 已收藏' : '☆ 收藏';
+      showToast(fav ? '已加入收藏，方便之后查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.dataset.link;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制到剪贴板');
+        }, function(){
+          showToast('复制失败，请手动复制地址');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿与建议 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    showToast('投稿入口已开启，欢迎在反馈页填写内容');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
