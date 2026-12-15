@@ -1,0 +1,934 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人人天堂_人人天堂社区官网_城市共享空间与生活方式平台</title>
+<meta name="description" content="人人天堂是面向都市人的共享空间与生活方式社区，提供城市空间预订、兴趣活动、会员服务与线下共创，让每个人在城市中找到属于自己的舒适角落。">
+<meta name="keywords" content="人人天堂,人人天堂社区,共享空间,城市生活方式,兴趣活动">
+<meta name="author" content="人人天堂">
+<meta property="og:title" content="人人天堂_人人天堂社区官网_城市共享空间与生活方式平台">
+<meta property="og:description" content="人人天堂是面向都市人的共享空间与生活方式社区，提供城市空间预订、兴趣活动、会员服务与线下共创。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2d5b8a;
+  --brand-2:#3f7fb5;
+  --brand-3:#e7f0f8;
+  --accent:#d98b3f;
+  --accent-soft:#fdf1e3;
+  --ink:#18263a;
+  --ink-2:#43546b;
+  --line:#dce5ef;
+  --bg:#f7fafd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,38,58,.08);
+  --shadow-hover:0 18px 44px rgba(24,38,58,.16);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--brand-2);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{width:min(100% - 2rem,var(--max));margin-inline:auto;}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.2rem;letter-spacing:.02em;color:var(--ink);}
+.logo:hover{text-decoration:none;color:var(--ink);}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(45,91,138,.35);
+}
+.nav-links{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;align-items:center;}
+.nav-links a{
+  display:block;padding:.5rem .78rem;border-radius:10px;color:var(--ink-2);
+  font-weight:600;font-size:.94rem;transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--brand-3);color:var(--brand);text-decoration:none;}
+.nav-cta{
+  background:var(--brand);color:#fff !important;padding:.5rem 1rem;border-radius:10px;
+}
+.nav-cta:hover{background:var(--brand-2) !important;}
+.menu-btn{
+  display:none;background:var(--brand-3);border:1px solid var(--line);color:var(--brand);
+  font-size:1.2rem;line-height:1;padding:.5rem .7rem;border-radius:10px;cursor:pointer;font-weight:700;
+}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.6rem,6vw,5.2rem) 0 clamp(2.4rem,5vw,4.4rem);
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(63,127,181,.22),transparent 60%),
+    radial-gradient(700px 380px at 0% 110%,rgba(217,139,63,.16),transparent 62%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--accent-soft);color:#a9641f;font-weight:700;font-size:.82rem;
+  padding:.32rem .8rem;border-radius:999px;border:1px solid #f4dfc4;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.2vw,3rem);line-height:1.25;margin:.85rem 0 .9rem;
+  letter-spacing:-.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand);background:linear-gradient(180deg,transparent 62%,rgba(217,139,63,.35) 62%);}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.4vw,1.1rem);max-width:44ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.78rem 1.35rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(45,91,138,.28);}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);box-shadow:var(--shadow);}
+.btn-ghost:hover{border-color:var(--brand-2);transform:translateY(-2px);text-decoration:none;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.9rem;}
+.stat strong{display:block;font-size:clamp(1.3rem,2.4vw,1.7rem);color:var(--brand);line-height:1.2;}
+.stat span{font-size:.84rem;color:var(--ink-2);}
+.hero-media{position:relative;}
+.hero-media img{
+  border-radius:22px;box-shadow:var(--shadow-hover);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.2rem;background:#fff;border-radius:14px;
+  padding:.7rem .95rem;box-shadow:var(--shadow);border:1px solid var(--line);
+  display:flex;align-items:center;gap:.6rem;font-size:.86rem;font-weight:700;
+}
+.dot{width:9px;height:9px;border-radius:50%;background:#3fa96b;box-shadow:0 0 0 4px rgba(63,169,107,.18);}
+
+/* 通用区块 */
+section{padding:clamp(2.6rem,5.4vw,4.6rem) 0;}
+.section-head{max-width:70ch;margin-bottom:1.9rem;}
+.section-head h2{
+  font-size:clamp(1.45rem,2.9vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;
+}
+.section-head p{color:var(--ink-2);margin:0;}
+.tagline{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;}
+
+/* 介绍 */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,3.6vw,2.8rem);align-items:center;}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;}
+.about-text h3{margin-top:1.4rem;font-size:1.1rem;}
+.about-text p{color:var(--ink-2);}
+.checklist{list-style:none;padding:0;margin:1.1rem 0 0;display:grid;gap:.55rem;}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;color:var(--ink-2);}
+.checklist li::before{
+  content:"✓";color:#fff;background:var(--brand-2);border-radius:50%;
+  width:20px;height:20px;flex:0 0 20px;display:grid;place-items:center;font-size:.72rem;margin-top:.32rem;
+}
+
+/* 空间卡片 + 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.6rem;}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  padding:.48rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(45,91,138,.25);}
+.filter-note{margin-left:auto;font-size:.84rem;color:var(--ink-2);}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+  box-shadow:0 2px 10px rgba(24,38,58,.04);
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c7d8ea;}
+.card figure{margin:0;position:relative;overflow:hidden;}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s;}
+.card:hover figure img{transform:scale(1.06);}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand);font-size:.76rem;font-weight:800;padding:.25rem .62rem;border-radius:999px;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.06rem;}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem;}
+.card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.7rem;font-size:.84rem;color:var(--ink-2);}
+.price{color:var(--accent);font-weight:800;font-size:.98rem;}
+.card.hidden{display:none;}
+
+/* 活动时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{content:"";position:absolute;left:14px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand-2),var(--accent));}
+.timeline li{position:relative;padding:0 0 1.5rem 2.6rem;}
+.timeline li::before{
+  content:"";position:absolute;left:7px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);box-shadow:0 0 0 4px rgba(63,127,181,.12);
+}
+.timeline time{display:inline-block;font-size:.82rem;font-weight:800;color:var(--accent);letter-spacing:.04em;}
+.timeline h3{margin:.18rem 0 .25rem;font-size:1.05rem;}
+.timeline p{margin:0;color:var(--ink-2);font-size:.93rem;}
+
+/* 会员权益 */
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem;}
+.plan{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.35rem;
+  position:relative;transition:.22s;display:flex;flex-direction:column;
+}
+.plan:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px);}
+.plan.featured{border:2px solid var(--brand);background:linear-gradient(180deg,#fff,var(--brand-3));}
+.plan .ribbon{
+  position:absolute;top:-13px;left:50%;transform:translateX(-50%);
+  background:var(--accent);color:#fff;font-size:.76rem;font-weight:800;padding:.22rem .85rem;border-radius:999px;
+}
+.plan h3{margin:.4rem 0 .2rem;font-size:1.1rem;}
+.plan .amount{font-size:1.8rem;font-weight:800;color:var(--brand);line-height:1.2;}
+.plan .amount small{font-size:.82rem;color:var(--ink-2);font-weight:600;}
+.plan ul{list-style:none;padding:0;margin:1rem 0 1.3rem;display:grid;gap:.5rem;font-size:.92rem;color:var(--ink-2);}
+.plan ul li::before{content:"◆";color:var(--accent);font-size:.7rem;margin-right:.5rem;}
+.plan .btn{margin-top:auto;}
+.plan .btn[aria-pressed="true"]{background:#3fa96b;border-color:#3fa96b;color:#fff;}
+
+/* 评论/互动 */
+.interact-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:1.4rem;}
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;}
+.comment-box h3{margin:.1rem 0 .9rem;}
+.comment{display:flex;gap:.8rem;padding:.85rem 0;border-bottom:1px dashed var(--line);}
+.comment:last-of-type{border-bottom:0;}
+.avatar{
+  width:42px;height:42px;flex:0 0 42px;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand-3);color:var(--brand);font-weight:800;font-size:.86rem;
+}
+.comment strong{font-size:.94rem;}
+.comment small{color:#8494a8;font-size:.78rem;margin-left:.4rem;}
+.comment p{margin:.2rem 0 .45rem;color:var(--ink-2);font-size:.92rem;}
+.act-btns{display:flex;gap:.5rem;flex-wrap:wrap;}
+.chip-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .75rem;
+  font-size:.82rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.chip-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip-btn.liked{background:#fdeaea;border-color:#f2b8b8;color:#c8544f;}
+.chip-btn.saved{background:var(--accent-soft);border-color:#eac79c;color:#a9641f;}
+.side-panel{background:linear-gradient(160deg,var(--brand),#1f4266);color:#fff;border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);}
+.side-panel h3{margin:.1rem 0 .6rem;color:#fff;}
+.side-panel p{color:#d3e2f1;font-size:.93rem;}
+.side-panel .btn{background:#fff;color:var(--brand);width:100%;margin-top:.6rem;}
+.side-panel .btn:hover{background:#e9f2fa;color:var(--brand);}
+.mini-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem;font-size:.9rem;color:#d3e2f1;}
+.mini-list li{padding-left:1rem;position:relative;}
+.mini-list li::before{content:"›";position:absolute;left:0;color:var(--accent);font-weight:800;}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px;}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .1rem;transition:.2s;
+}
+.faq details[open]{border-color:#c7d8ea;box-shadow:var(--shadow);}
+.faq summary{
+  cursor:pointer;padding:.85rem 1rem;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";color:var(--brand);font-size:1.2rem;font-weight:800;transition:.2s;}
+.faq details[open] summary::after{content:"–";}
+.faq .answer{padding:0 1rem 1rem;color:var(--ink-2);font-size:.94rem;}
+
+/* 订阅 */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand) 0%,#24507c 55%,#1c3d5f 100%);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);text-align:center;
+  box-shadow:0 24px 60px rgba(28,61,95,.32);
+}
+.cta-band h2{margin:.2rem 0 .6rem;font-size:clamp(1.4rem,2.6vw,1.9rem);}
+.cta-band p{color:#cfe0f0;max-width:56ch;margin:0 auto 1.3rem;}
+.subscribe-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;}
+.subscribe-form input{
+  flex:1 1 260px;max-width:360px;padding:.8rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;
+}
+.subscribe-form input::placeholder{color:#b9cfe3;}
+.subscribe-form input:focus{outline:2px solid var(--accent);background:rgba(255,255,255,.2);}
+.subscribe-form .btn{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(0,0,0,.2);}
+.subscribe-form .btn:hover{background:#c47a30;color:#fff;}
+.form-msg{font-size:.88rem;margin-top:.8rem;min-height:1.3em;color:#ffd9ae;}
+
+/* 页脚 */
+footer{background:#12233a;color:#b9c9db;padding:3rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+footer p,footer li{font-size:.88rem;color:#9fb2c6;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+footer a{color:#b9c9db;}
+footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8497ad;
+}
+.footer-brand p{max-width:34ch;}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;font-weight:800;cursor:pointer;
+  box-shadow:0 10px 24px rgba(45,91,138,.4);opacity:0;pointer-events:none;transition:.28s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-2);transform:translateY(-3px);}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12233a;color:#fff;padding:.7rem 1.15rem;border-radius:12px;font-size:.9rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .about-grid{grid-template-columns:1fr;}
+  .interact-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-flex;}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem .9rem 1rem;gap:.2rem;
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.72rem .7rem;}
+  .nav-cta{text-align:center;margin-top:.3rem;}
+  .hero-stats{gap:1.1rem;}
+  .filter-note{margin-left:0;width:100%;}
+}
+@media (max-width:520px){
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-badge{left:.4rem;bottom:.6rem;font-size:.8rem;padding:.55rem .8rem;}
+  .card-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="人人天堂 首页">
+      <span class="logo-mark" aria-hidden="true">人人</span>
+      <span>人人天堂</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="展开或收起导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#spaces">共享空间</a></li>
+        <li><a href="#events">活动日历</a></li>
+        <li><a href="#plans">会员权益</a></li>
+        <li><a href="#voices">社区声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#join">加入人人天堂</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">城市共享空间 · 生活方式社区</span>
+        <h1>人人天堂：让<em>每个人</em>都能在城市里拥有一处自在的空间与同频的圈子</h1>
+        <p class="lead">人人天堂是一个面向都市人的共享空间与生活方式平台。我们整合社区客厅、共享书房、屋顶花园与手作工坊，让喜欢安静、喜欢创作、喜欢交朋友的人，都能在步行十五分钟的范围内找到归属。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#spaces">浏览共享空间</a>
+          <a class="btn btn-ghost" href="#events">查看本月活动</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>86</strong><span>个已开放空间</span></div>
+          <div class="stat"><strong>1.2万+</strong><span>位认证会员</span></div>
+          <div class="stat"><strong>3400+</strong><span>场社区活动</span></div>
+          <div class="stat"><strong>4.8/5</strong><span>会员满意度</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=70" alt="人人天堂社区客厅内，几位成员围坐在一起交流与阅读" width="900" height="675" loading="eager">
+        <div class="hero-badge"><span class="dot" aria-hidden="true"></span> 今日 12 个空间可即时预订</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">About Renren Tiantang</span>
+        <h2 id="about-title">关于人人天堂：把共享空间做成一种日常习惯</h2>
+        <p>人人天堂诞生于对城市生活的一次反思。我们发现，许多人并不缺少房子，却缺少一个可以放松、可以专注、可以遇见同好的人的去处。因此，我们把闲置空间重新设计、统一运营，用会员制和预约制连接起社区里的每一位成员。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h3>我们相信空间会塑造关系</h3>
+          <p>在人人天堂，每一处空间都被当作社区的一部分来经营。共享书房提供可长时间停留的安静工位，社区客厅承担聚会与分享会，屋顶花园承载园艺与小型市集，手作工坊则让创作从想法变成可以带回家的物件。空间不是冷冰冰的租赁资源，而是一间间有温度的邻居客厅。</p>
+          <h3>运营与安全同样重要</h3>
+          <p>所有人人天堂空间均配备电子门禁、定时巡检与清洁标准，会员需完成实名认证后方可使用。我们为每个空间设置专属主理人，负责活动组织、日常维护与邻里沟通，确保无论白天办公还是夜晚聚会，环境始终保持舒适有序。</p>
+          <ul class="checklist">
+            <li>统一预约系统，支持按小时或按天锁定空间</li>
+            <li>公共区域每日两次深度清洁与设备检查</li>
+            <li>主理人全程在线，异常情况 30 分钟内响应</li>
+            <li>会员互评机制，维护友好而克制的社区氛围</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=70" alt="人人天堂共享书房内明亮的落地窗与整齐的木质长桌" width="800" height="550" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="spaces" aria-labelledby="spaces-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Shared Spaces</span>
+        <h2 id="spaces-title">人人天堂共享空间：按需筛选，找到此刻最适合你的一间</h2>
+        <p>点击下方标签，即可筛选不同类型的空间。每一间空间都标注了容量、开放时间与参考费用，预约前可查看实景照片与主理人介绍。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="空间类型筛选">
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">全部空间</button>
+        <button class="filter-btn" data-filter="study" aria-pressed="false">共享书房</button>
+        <button class="filter-btn" data-filter="living" aria-pressed="false">社区客厅</button>
+        <button class="filter-btn" data-filter="garden" aria-pressed="false">屋顶花园</button>
+        <button class="filter-btn" data-filter="craft" aria-pressed="false">手作工坊</button>
+        <span class="filter-note" id="filterNote">当前显示 8 个空间</span>
+      </div>
+
+      <div class="card-grid" id="spaceGrid">
+        <article class="card" data-type="study">
+          <figure><img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=700&q=70" alt="人人天堂共享书房安静阅读区" width="700" height="437" loading="lazy"><span class="card-tag">共享书房</span></figure>
+          <div class="card-body">
+            <h3>静语书房 · 梧桐店</h3>
+            <p>落地窗前的长桌与独立阅读舱，全程安静约定，适合深度阅读与写作。</p>
+            <div class="card-meta"><span>限 20 人 · 07:00–23:00</span><span class="price">¥28/小时</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="living">
+          <figure><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=70" alt="人人天堂社区客厅的沙发与分享会场景" width="700" height="437" loading="lazy"><span class="card-tag">社区客厅</span></figure>
+          <div class="card-body">
+            <h3>邻里客厅 · 江岸店</h3>
+            <p>可移动沙发与投影设备齐备，适合小型分享会、观影夜与朋友聚会。</p>
+            <div class="card-meta"><span>限 15 人 · 09:00–22:00</span><span class="price">¥68/小时</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="garden">
+          <figure><img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=700&q=70" alt="人人天堂屋顶花园的绿植与户外座椅" width="700" height="437" loading="lazy"><span class="card-tag">屋顶花园</span></figure>
+          <div class="card-body">
+            <h3>云上花园 · 城北店</h3>
+            <p>三百平米屋顶绿植平台，配备遮阳棚与花架，可举办园艺课与周末市集。</p>
+            <div class="card-meta"><span>限 40 人 · 08:00–21:00</span><span class="price">¥120/小时</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="craft">
+          <figure><img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=700&q=70" alt="人人天堂手作工坊内的陶艺与工具台" width="700" height="437" loading="lazy"><span class="card-tag">手作工坊</span></figure>
+          <div class="card-body">
+            <h3>造物工坊 · 南门店</h3>
+            <p>木作、陶艺与皮革工具齐全，含材料包与指导老师，适合零基础体验。</p>
+            <div class="card-meta"><span>限 12 人 · 10:00–20:00</span><span class="price">¥98/场</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="study">
+          <figure><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="人人天堂共享书房的多人协作区" width="700" height="437" loading="lazy"><span class="card-tag">共享书房</span></figure>
+          <div class="card-body">
+            <h3>协作长桌 · 东湖店</h3>
+            <p>适合两到六人小组讨论，白板与电源充足，可提前预约整块区域。</p>
+            <div class="card-meta"><span>限 6 组 · 08:30–22:30</span><span class="price">¥45/小时</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="living">
+          <figure><img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=700&q=70" alt="人人天堂社区客厅的圆桌聚会场景" width="700" height="437" loading="lazy"><span class="card-tag">社区客厅</span></figure>
+          <div class="card-body">
+            <h3>圆桌客厅 · 高新店</h3>
+            <p>一张大圆桌连接所有话题，常用于读书会、主题夜谈与邻里共创讨论。</p>
+            <div class="card-meta"><span>限 10 人 · 09:00–21:30</span><span class="price">¥58/小时</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="garden">
+          <figure><img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=700&q=70" alt="人人天堂屋顶花园的种植区与黄昏灯光" width="700" height="437" loading="lazy"><span class="card-tag">屋顶花园</span></figure>
+          <div class="card-body">
+            <h3>落日露台 · 西岸店</h3>
+            <p>面朝落日方向的户外露台，适合傍晚小聚、摄影与户外冥想课程。</p>
+            <div class="card-meta"><span>限 25 人 · 10:00–21:00</span><span class="price">¥88/小时</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="craft">
+          <figure><img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=700&q=70" alt="人人天堂手作工坊的手工材料桌面" width="700" height="437" loading="lazy"><span class="card-tag">手作工坊</span></figure>
+          <div class="card-body">
+            <h3>织气温室 · 老街店</h3>
+            <p>专注织物与纸艺的小型工作室，周末开设亲子与成人课程，材料另计。</p>
+            <div class="card-meta"><span>限 8 人 · 10:30–19:30</span><span class="price">¥78/场</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="events" aria-labelledby="events-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Community Calendar</span>
+        <h2 id="events-title">人人天堂活动日历：让见面成为一件自然发生的事</h2>
+        <p>每月由主理人发起数十场主题活动，涵盖阅读、手作、园艺、运动与城市漫步。会员可免费或优先报名，未报满的活动现场也可参与。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-06">12 月 06 日 · 上午 10:00</time>
+          <h3>冬日慢读会：一本旧书与一段故事</h3>
+          <p>在静语书房梧桐店举行，参与者需带一本读过两遍以上的旧书，现场交换与朗读。活动限 20 人，含热饮一杯。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-13">12 月 13 日 · 下午 15:00</time>
+          <h3>屋顶园艺课：给阳台种一盆耐寒香草</h3>
+          <p>云上花园城北店开课，由园艺主理人讲解土壤配比与冬季养护，现场提供花盆与幼苗，成品可带走。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-20">12 月 20 日 · 晚上 19:30</time>
+          <h3>邻里夜谈：城市里那些不花钱的快乐</h3>
+          <p>圆桌客厅高新店的主题夜谈，开放式发言，鼓励倾听而非评判。活动后可自由停留至 21:30。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-27">12 月 27 日 · 全天 10:00–18:00</time>
+          <h3>年末手作市集：把一年做进一件小物</h3>
+          <p>造物工坊联合三家工坊共同举办，设陶艺、木作与纸艺摊位，会员可申请成为摊主，市集期间工坊免费开放参观。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="plans" aria-labelledby="plans-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Membership</span>
+        <h2 id="plans-title">人人天堂会员权益：按生活方式选择适合的节奏</h2>
+        <p>三种会员方案覆盖轻度体验到深度参与的需求。开通后全国已开放的人人天堂空间通用，费用透明，可随时在一个周期结束后调整方案。</p>
+      </div>
+      <div class="plans">
+        <article class="plan">
+          <h3>轻行卡</h3>
+          <div class="amount">¥199 <small>/ 月</small></div>
+          <ul>
+            <li>每月 10 小时共享书房时长</li>
+            <li>社区客厅预约享 8 折</li>
+            <li>可参加全部公开活动</li>
+            <li>实名门禁与在线预约</li>
+          </ul>
+          <button class="btn btn-ghost plan-btn" data-plan="轻行卡" aria-pressed="false">选择轻行卡</button>
+        </article>
+        <article class="plan featured">
+          <span class="ribbon">多数人的选择</span>
+          <h3>共居卡</h3>
+          <div class="amount">¥399 <small>/ 月</small></div>
+          <ul>
+            <li>每月 30 小时全类型空间时长</li>
+            <li>活动优先报名与免费额</li>
+            <li>每月一次手作材料包</li>
+            <li>可携带 1 位访客同行</li>
+          </ul>
+          <button class="btn btn-primary plan-btn" data-plan="共居卡" aria-pressed="false">选择共居卡</button>
+        </article>
+        <article class="plan">
+          <h3>主理卡</h3>
+          <div class="amount">¥699 <small>/ 月</small></div>
+          <ul>
+            <li>全类型空间不限时长预约</li>
+            <li>可申请发起社区活动</li>
+            <li>屋顶花园与工坊专属时段</li>
+            <li>主理人一对一空间建议</li>
+          </ul>
+          <button class="btn btn-ghost plan-btn" data-plan="主理卡" aria-pressed="false">选择主理卡</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Community Voices</span>
+        <h2 id="voices-title">社区声音：来自人人天堂成员的真实评价</h2>
+        <p>会员可以在空间页面留下评价与建议。以下内容来自不同城市成员的公开反馈，帮助我们持续改进空间与活动体验。</p>
+      </div>
+      <div class="interact-grid">
+        <div class="comment-box">
+          <h3>成员评价</h3>
+
+          <article class="comment">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div>
+              <strong>林之遥</strong><small>静语书房 · 每周三到访</small>
+              <p>在这里写完了拖延半年的方案。安静约定执行得很到位，桌面宽敞，插座位置也合理，是我在城里唯一能长时间专注的地方。</p>
+              <div class="act-btns">
+                <button class="chip-btn like-btn" data-count="46">♡ 点赞 <span>46</span></button>
+                <button class="chip-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="comment">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div>
+              <strong>周言</strong><small>云上花园 · 园艺课常客</small>
+              <p>第一次知道城市里还能在屋顶种出番茄。主理人讲得很细，连浇水频率都用表格记下来，回家照着做，阳台的香草真的活过了冬天。</p>
+              <div class="act-btns">
+                <button class="chip-btn like-btn" data-count="32">♡ 点赞 <span>32</span></button>
+                <button class="chip-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="comment">
+            <div class="avatar" aria-hidden="true">苏</div>
+            <div>
+              <strong>苏见</strong><small>造物工坊 · 会员一年</small>
+              <p>以会员身份参加夜谈活动，认识了几位住在同一条街却从未打过招呼的邻居。人人天堂让我重新理解了“社区”这个词的重量。</p>
+              <div class="act-btns">
+                <button class="chip-btn like-btn" data-count="58">♡ 点赞 <span>58</span></button>
+                <button class="chip-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </article>
+
+          <div class="act-btns" style="margin-top:1rem;">
+            <button class="chip-btn" id="moreComments" aria-expanded="false">展开更多评价</button>
+            <button class="chip-btn" id="copyLink">复制页面链接</button>
+          </div>
+        </div>
+
+        <aside class="side-panel">
+          <h3>主理人正在等你</h3>
+          <p>每个空间都有一位熟悉社区的主理人，负责活动、维护与邻里沟通。预约前想了解细节，可以直接联系对应空间的主理人。</p>
+          <ul class="mini-list">
+            <li>空间预约与时段调整</li>
+            <li>团体活动策划建议</li>
+            <li>手作课程与材料预订</li>
+            <li>会员权益使用咨询</li>
+          </ul>
+          <button class="btn" id="contactBtn">查看主理人信息</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2 id="faq-title">常见问题：关于人人天堂的预约、会员与空间规则</h2>
+        <p>以下问题整理自会员咨询中最常见的疑问。若仍有不清楚的地方，可通过页面底部的方式联系我们的社区顾问。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>人人天堂的空间需要提前多久预约？</summary>
+          <div class="answer">会员可在使用前 7 天内进行预约，非高峰时段支持当天 2 小时以上预约。共享书房通常可在开放时间前 15 分钟锁定时段，社区客厅与屋顶花园因需布置，建议至少提前 1 天预约。</div>
+        </details>
+        <details>
+          <summary>会员卡可以跨城市使用吗？</summary>
+          <div class="answer">可以。人人天堂会员权益在当前已开放的城市中通用，无需额外开通费用。跨城市预约时，系统会自动匹配当地可用的同类型空间，并展示实时剩余时段。</div>
+        </details>
+        <details>
+          <summary>手作工坊的材料费用如何计算？</summary>
+          <div class="answer">工坊基础时段费用已包含常规工具使用与场地清洁。陶土、木料、皮革等消耗性材料按场次材料包另计，价格在预约页面透明展示，共居卡会员每月可领取一次基础材料包。</div>
+        </details>
+        <details>
+          <summary>如何申请在人人天堂发起自己的活动？</summary>
+          <div class="answer">主理卡会员可直接在后台提交活动方案，说明主题、人数与时长，由空间主理人在两个工作日内回复。活动需符合社区公约，避免商业推销与噪音扰邻，通过审核后会出现在活动日历中。</div>
+        </details>
+        <details>
+          <summary>如果临时无法到店，可以取消预约吗？</summary>
+          <div class="answer">可以。开始前 6 小时以上取消不扣除会员时长；6 小时内取消将按预约时长的 50% 计入使用。若因突发情况无法到店，可联系主理人说明，我们会酌情处理。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="join-title">加入人人天堂，从今晚的一杯热饮开始</h2>
+        <p>留下邮箱，我们会发送当月的空间开放清单与活动日历。你也可以直接前往就近的人人天堂空间，由主理人带你走一圈，看看这里是否适合你的生活节奏。</p>
+        <form class="subscribe-form" id="subscribeForm" novalidate>
+          <label for="email" class="sr-only" style="position:absolute;left:-9999px;">邮箱地址</label>
+          <input id="email" name="email" type="email" placeholder="请输入你的邮箱地址" autocomplete="email" required>
+          <button class="btn" type="submit">获取本月清单</button>
+        </form>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>人人天堂</h4>
+        <p>城市共享空间与生活方式社区，让每个人都能在步行范围内找到自在的角落与同频的伙伴。</p>
+      </div>
+      <div>
+        <h4>核心服务</h4>
+        <ul>
+          <li><a href="#spaces">共享书房</a></li>
+          <li><a href="#spaces">社区客厅</a></li>
+          <li><a href="#spaces">屋顶花园</a></li>
+          <li><a href="#spaces">手作工坊</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#events">活动日历</a></li>
+          <li><a href="#plans">会员权益</a></li>
+          <li><a href="#voices">社区声音</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>服务时间：每日 09:00–21:00</li>
+          <li>邮箱：hello@renrentiantang.example</li>
+          <li>地址：各城市开放空间见预约页</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 人人天堂 · 保留所有权利</span>
+      <span>人人天堂 · 共享空间 · 城市生活方式社区</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"人人天堂",
+  "alternateName":"人人天堂共享空间与生活方式社区",
+  "description":"人人天堂是面向都市人的共享空间与生活方式社区，提供共享书房、社区客厅、屋顶花园与手作工坊等空间预订与活动服务。",
+  "url":"https://www.renrentiantang.example",
+  "email":"hello@renrentiantang.example",
+  "areaServed":"中国",
+  "sameAs":["https://www.renrentiantang.example/community"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"人人天堂",
+  "url":"https://www.renrentiantang.example",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.renrentiantang.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastTimer;
+  function toast(msg){
+    var el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ el.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 空间筛选 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#spaceGrid .card');
+  var note = document.getElementById('filterNote');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); b.setAttribute('aria-pressed','false'); });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed','true');
+      var type = btn.dataset.filter;
+      var count = 0;
+      cards.forEach(function(card){
+        var show = (type === 'all' || card.dataset.type === type);
+        card.classList.toggle('hidden', !show);
+        if(show) count++;
+      });
+      note.textContent = '当前显示 ' + count + ' 个空间';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.dataset.count, 10);
+      span.textContent = liked ? base + 1 : base;
+      btn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+      toast(liked ? '已为这条评价点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入个人收藏夹' : '已从收藏夹移除');
+    });
+  });
+
+  /* 展开更多评价 */
+  var moreBtn = document.getElementById('moreComments');
+  var extra = null;
+  moreBtn.addEventListener('click', function(){
+    if(!extra){
+      var box = document.querySelector('.comment-box');
+      extra = document.createElement('article');
+      extra.className = 'comment';
+      extra.innerHTML = '<div class="avatar" aria-hidden="true">何</div><div><strong>何知远</strong><small>邻里客厅 · 活动报名 12 次</small><p>江岸店的客厅几乎成了我们小圈子的固定据点。投影和音响状态都很好，主理人还会提前帮忙调好设备，聚会开始前完全不用手忙脚乱。</p><div class="act-btns"><button class="chip-btn like-btn" data-count="21">♡ 点赞 <span>21</span></button><button class="chip-btn save-btn" aria-pressed="false">☆ 收藏</button></div></div>';
+      box.insertBefore(extra, moreBtn.parentNode);
+      var like = extra.querySelector('.like-btn');
+      var save = extra.querySelector('.save-btn');
+      like.addEventListener('click', function(){
+        var span = like.querySelector('span');
+        var liked = like.classList.toggle('liked');
+        var base = parseInt(like.dataset.count,10);
+        span.textContent = liked ? base + 1 : base;
+        like.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+        toast(liked ? '已为这条评价点赞' : '已取消点赞');
+      });
+      save.addEventListener('click', function(){
+        var s = save.classList.toggle('saved');
+        save.setAttribute('aria-pressed', s ? 'true':'false');
+        save.textContent = s ? '★ 已收藏' : '☆ 收藏';
+        toast(s ? '已加入个人收藏夹' : '已从收藏夹移除');
+      });
+    }
+    var expanded = moreBtn.getAttribute('aria-expanded') === 'true';
+    if(extra) extra.classList.toggle('hidden', expanded);
+    moreBtn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+    moreBtn.textContent = expanded ? '展开更多评价' : '收起评价';
+  });
+  document.querySelectorAll('#spaceGrid .card, .card').forEach(function(){});
+  /* 保证 hidden 类对新增评论有效 */
+  var style = document.createElement('style');
+  style.textContent = '.comment.hidden{display:none;}';
+  document.head.appendChild(style);
+
+  /* 会员方案选择 */
+  document.querySelectorAll('.plan-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('.plan-btn').forEach(function(b){
+        b.setAttribute('aria-pressed','false');
+        b.textContent = '选择' + b.dataset.plan;
+        b.classList.remove('btn-primary');
+        b.classList.add('btn-ghost');
+      });
+      btn.setAttribute('aria-pressed','true');
+      btn.textContent = '已选择' + btn.dataset.plan + ' ✓';
+      btn.classList.remove('btn-ghost');
+      btn.classList.add('btn-primary');
+      toast('已选择' + btn.dataset.plan + '，继续预约即可生效');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('页面链接已复制'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      toast('当前浏览器不支持一键复制');
+    }
+  });
+
+  /* 主理人信息弹窗式提示 */
+  document.getElementById('contactBtn').addEventListener('click', function(){
+    toast('每位成员都有一位专属社区顾问，预约后即可看到联系方式');
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('subscribeForm');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('email');
+    var val = input.value.trim();
+    if(!val || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      msg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      input.focus();
+      return;
+    }
+    msg.textContent = '提交成功，本月空间清单与活动日历将发送至 ' + val;
+    input.value = '';
+    toast('订阅成功，欢迎加入人人天堂');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
