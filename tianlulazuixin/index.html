@@ -1,0 +1,943 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天噜啦最新官网_天噜啦平台入口_天噜啦官网首页导航</title>
+<meta name="description" content="天噜啦最新官网首页，提供天噜啦平台入口、官方动态、品牌介绍、常见问题与联系渠道，帮助用户快速找到天噜啦官网最新地址与官方信息。">
+<meta name="keywords" content="天噜啦最新官网,天噜啦平台入口,天噜啦官网首页导航">
+<meta name="theme-color" content="#1c4f7c">
+<link rel="canonical" href="https://www.tianlula.example.com/">
+<style>
+:root{
+  --brand:#1c4f7c;
+  --brand-2:#2f7fb5;
+  --accent:#e8a33d;
+  --accent-soft:#fdf3e2;
+  --ink:#1b2430;
+  --ink-soft:#4a5866;
+  --line:#dde4ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(28,79,124,.09);
+  --shadow-hover:0 12px 34px rgba(28,79,124,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;transition:color .2s;}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,4.4vw,2.6rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.3rem,2.8vw,1.9rem);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+.section-head{max-width:780px;margin-bottom:1.8rem;}
+.section-head .eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;font-size:.8rem;text-transform:uppercase;}
+.section-head p{color:var(--ink-soft);}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.22rem;color:var(--brand);letter-spacing:1px;
+}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;
+  border-radius:10px;padding:.55rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-2);}
+.main-nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;
+  color:var(--ink-soft);font-size:.95rem;font-weight:500;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand);text-decoration:none;}
+.main-nav a.active{color:var(--brand);background:var(--accent-soft);}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(232,163,61,.22),transparent 62%),
+    radial-gradient(720px 380px at 6% 108%,rgba(47,127,181,.24),transparent 60%),
+    linear-gradient(160deg,#eef4fa 0%,#f7fafd 55%,#eaf2f8 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);
+  align-items:center;padding:clamp(2rem,5vw,3.6rem) 0;
+}
+.hero h1 span{color:var(--brand-2);}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:34em;}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.4rem;padding:0;list-style:none;}
+.badge-row li{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .85rem;font-size:.85rem;color:var(--brand);font-weight:600;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border-radius:11px;padding:.7rem 1.35rem;font-weight:700;font-size:.98rem;
+  border:1.5px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(28,79,124,.26);}
+.btn-primary:hover{background:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--brand);}
+.btn-ghost:hover{background:var(--accent-soft);color:var(--brand);text-decoration:none;transform:translateY(-2px);}
+.hero-art{position:relative;}
+.hero-art img{border-radius:18px;box-shadow:var(--shadow-hover);}
+.hero-tag{
+  position:absolute;left:-8px;bottom:18px;background:#fff;border-radius:12px;
+  padding:.6rem .95rem;box-shadow:var(--shadow);font-size:.85rem;color:var(--brand);font-weight:700;
+  border-left:4px solid var(--accent);
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
+  margin-top:1.8rem;
+}
+.hero-stats div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem .9rem;text-align:center;}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--brand);}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft);}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c7d9e8;}
+.card h3{color:var(--brand);}
+.card p{color:var(--ink-soft);margin-bottom:.6rem;}
+.card .num{
+  display:inline-grid;place-items:center;width:38px;height:38px;border-radius:10px;
+  background:var(--accent-soft);color:var(--brand);font-weight:800;margin-bottom:.8rem;
+}
+.card ul{margin:.4rem 0 0;padding-left:1.1rem;color:var(--ink-soft);font-size:.94rem;}
+.card ul li{margin-bottom:.3rem;}
+.tag{
+  display:inline-block;background:var(--accent-soft);color:#8a5a12;
+  border-radius:6px;padding:.1rem .55rem;font-size:.78rem;font-weight:700;margin-left:.4rem;
+}
+
+/* highlights strip */
+.strip{
+  background:linear-gradient(120deg,var(--brand),#2a6a9c 55%,#357fae);
+  color:#eaf3fa;
+}
+.strip .section-head h2,.strip .section-head .eyebrow{color:#fff;}
+.strip .section-head .eyebrow{opacity:.85;}
+.strip .section-head p{color:#d5e6f3;}
+.strip .card{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);box-shadow:none;color:#eaf3fa;}
+.strip .card:hover{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.35);}
+.strip .card h3{color:#fff;}
+.strip .card p,.strip .card ul{color:#d6e7f4;}
+.strip .card .num{background:rgba(255,255,255,.16);color:#fff;}
+
+/* news + filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.4rem;
+}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;transition:.2s;font-weight:600;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;min-width:210px;
+}
+.search-box input{border:none;outline:none;background:transparent;font-size:.9rem;width:100%;color:var(--ink);}
+.search-box svg{flex:0 0 auto;color:var(--brand-2);}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.news-card{
+  display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s;
+}
+.news-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.news-card img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.news-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.news-body .meta{font-size:.8rem;color:var(--ink-soft);display:flex;gap:.6rem;align-items:center;margin-bottom:.45rem;}
+.news-body h3{font-size:1.05rem;color:var(--ink);margin-bottom:.45rem;}
+.news-body p{font-size:.92rem;color:var(--ink-soft);flex:1;}
+.news-actions{display:flex;align-items:center;gap:.7rem;margin-top:.6rem;}
+.action-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.28rem .8rem;font-size:.83rem;color:var(--ink-soft);
+  cursor:pointer;transition:.2s;
+}
+.action-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.action-btn.liked{background:#fdeaea;border-color:#e38b8b;color:#b8392f;}
+.action-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#8a5a12;}
+.empty-tip{
+  display:none;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:2rem 1rem;
+}
+
+/* faq */
+.faq{max-width:900px;margin:0 auto;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.85rem;overflow:hidden;box-shadow:var(--shadow);
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .chev{transition:transform .25s;color:var(--brand-2);flex:0 0 auto;}
+.faq-item.open .chev{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-a p{color:var(--ink-soft);font-size:.95rem;}
+.faq-item.open .faq-a{padding-bottom:1rem;}
+
+/* about / contact */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;}
+.about-grid img{border-radius:16px;box-shadow:var(--shadow);}
+.about-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.7rem;}
+.about-list li{
+  background:#fff;border:1px solid var(--line);border-radius:11px;padding:.7rem .95rem;
+  display:flex;gap:.7rem;align-items:flex-start;font-size:.94rem;color:var(--ink-soft);
+}
+.about-list strong{color:var(--brand);}
+.check{color:var(--accent);font-weight:900;flex:0 0 auto;}
+.contact-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);
+}
+.contact-row{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-bottom:1px dashed var(--line);font-size:.94rem;}
+.contact-row:last-child{border-bottom:none;}
+.contact-row span:first-child{color:var(--ink-soft);}
+.contact-row span:last-child{color:var(--brand);font-weight:700;}
+
+/* footer */
+.site-footer{background:#122d44;color:#c9dbe8;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem;}
+.site-footer a{color:#b8d0e2;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.footer-links{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.site-footer p{font-size:.9rem;color:#a7c2d6;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#93b2c8;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#122d44;color:#fff;padding:.65rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,30,45,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:100;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;
+  padding:1.7rem;box-shadow:0 24px 60px rgba(0,0,0,.32);position:relative;
+  max-height:88vh;overflow:auto;
+}
+.modal h3{color:var(--brand);padding-right:2rem;}
+.modal p{font-size:.94rem;color:var(--ink-soft);}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;background:var(--bg);border:none;
+  width:32px;height:32px;border-radius:50%;font-size:1.1rem;cursor:pointer;color:var(--ink-soft);
+}
+.modal-close:hover{background:#e6eef5;color:var(--brand);}
+.form-row{margin-bottom:.85rem;}
+.form-row label{display:block;font-size:.88rem;font-weight:700;color:var(--ink);margin-bottom:.3rem;}
+.form-row input,.form-row textarea{
+  width:100%;border:1px solid var(--line);border-radius:9px;padding:.55rem .75rem;
+  font-size:.93rem;font-family:inherit;color:var(--ink);background:#fbfdff;
+}
+.form-row textarea{min-height:90px;resize:vertical;}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:.4rem;}
+
+/* back to top */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(28,79,124,.35);opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-2);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-art{order:-1;max-width:640px;}
+  .grid-3,.news-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .about-grid{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{padding:.6rem .7rem;}
+  .header-inner{position:relative;}
+  .grid-3,.grid-2,.news-grid{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem;}
+  .hero-tag{position:static;display:inline-block;margin-top:.8rem;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .search-box{min-width:0;}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem;}
+  .contact-row{flex-direction:column;gap:.1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"天噜啦最新官网",
+      "url":"https://www.tianlula.example.com/",
+      "inLanguage":"zh-CN",
+      "description":"天噜啦最新官网首页，提供天噜啦平台入口、官方动态、品牌介绍与常见问题。"
+    },
+    {
+      "@type":"Organization",
+      "name":"天噜啦",
+      "url":"https://www.tianlula.example.com/",
+      "description":"天噜啦是一站式生活服务与内容聚合平台，通过天噜啦最新官网统一发布平台入口与官方信息。",
+      "contactPoint":{
+        "@type":"ContactPoint",
+        "contactType":"官方客服",
+        "email":"service@tianlula.example.com",
+        "availableLanguage":"zh-CN"
+      }
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="天噜啦最新官网首页">
+      <span class="logo-mark" aria-hidden="true">天</span>
+      <span>天噜啦</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">平台概览</a></li>
+        <li><a href="#services">核心服务</a></li>
+        <li><a href="#news">官方动态</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系官方</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="section-head"><span class="eyebrow">TIANLULA OFFICIAL</span></p>
+        <h1 id="heroTitle">天噜啦最新官网：<span>一站式平台入口与官方信息发布中心</span></h1>
+        <p class="lead">天噜啦最新官网是平台对外统一的信息窗口。这里汇总天噜啦平台入口、版本更新、服务说明与使用指引，帮助你快速确认官方渠道，避免误入仿冒页面。无论是初次了解天噜啦，还是长期使用的老朋友，都能在官网首页找到清晰的入口与可信的说明。</p>
+        <ul class="badge-row">
+          <li>官方入口统一发布</li>
+          <li>页面版本实时同步</li>
+          <li>使用指引清晰易查</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#services">查看平台服务</a>
+          <a class="btn btn-ghost" href="#news">阅读最新动态</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>7×24</strong><span>在线信息展示</span></div>
+          <div><strong>6 类</strong><span>核心服务板块</span></div>
+          <div><strong>1 个</strong><span>官方统一入口</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="天噜啦最新官网团队协作场景，展示平台服务与官方信息发布工作" width="900" height="600" loading="eager">
+        <span class="hero-tag">天噜啦官方信息，以最新官网页面为准</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="section" id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">平台概览</span>
+        <h2 id="introTitle">认识天噜啦：从官网首页开始了解的平台</h2>
+        <p>天噜啦以“简单、稳定、可信”为产品理念，围绕日常生活与线上服务提供聚合能力。天噜啦最新官网承担着对外说明与入口指引的职责，页面结构清晰，内容持续更新，任何一个新访客都能在几分钟内弄清平台提供了什么、从哪里进入、遇到问题找谁。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>平台定位清晰</h3>
+          <p>天噜啦定位为面向大众的生活服务与内容聚合平台，强调使用门槛低、功能入口集中、信息呈现直观。</p>
+          <ul>
+            <li>统一账号体系，减少重复注册</li>
+            <li>服务板块按场景归类</li>
+            <li>页面加载与阅读体验优先</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>官网入口唯一</h3>
+          <p>天噜啦最新官网是平台入口的权威发布地。版本调整、域名说明、访问方式变化都会在官网首页第一时间同步。</p>
+          <ul>
+            <li>入口信息集中展示</li>
+            <li>避免第三方页面误导</li>
+            <li>更新记录可回溯查阅</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>服务内容实用</h3>
+          <p>从信息查询到日常协作，天噜啦把分散的需求整合到同一套交互框架中，让用户少走弯路。</p>
+          <ul>
+            <li>常见需求快速触达</li>
+            <li>操作路径短，反馈及时</li>
+            <li>持续根据反馈优化细节</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section strip" id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">核心服务</span>
+        <h2 id="servicesTitle">天噜啦平台入口背后的四类核心能力</h2>
+        <p>天噜啦最新官网把平台能力拆解成容易被理解的几个模块。用户可以从官网首页进入对应板块，也可以先阅读说明再决定是否使用。以下四类能力构成了天噜啦日常服务的主要骨架。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="num">A</span>
+          <h3>信息聚合与查询</h3>
+          <p>天噜啦将分散在不同角落的实用信息进行归类整理，用户无需在多个页面之间来回切换。官网入口提供了清晰的导航层级，让查询过程更连贯。</p>
+          <p>聚合页支持按主题浏览，也支持直接定位到某一类内容。对于经常查阅固定信息的用户，这种结构能显著减少重复操作。</p>
+        </article>
+        <article class="card">
+          <span class="num">B</span>
+          <h3>账号与个人中心</h3>
+          <p>统一账号是天噜啦的基础能力。登录后，个人中心集中展示使用记录、收藏内容与偏好设置，方便随时回顾和调整。</p>
+          <p>账号安全方面，平台提供登录提醒与设备管理入口。若发现异常，可通过官网联系渠道及时反馈，官方会按流程协助核查。</p>
+        </article>
+        <article class="card">
+          <span class="num">C</span>
+          <h3>内容收藏与整理</h3>
+          <p>天噜啦支持将感兴趣的内容加入收藏，并按自己的习惯分组。收藏状态在不同设备间保持同步，换设备后依旧能找到此前保存的内容。</p>
+          <p>本页的官方动态区域同样提供收藏与点赞交互，方便你在浏览最新资讯时随手标记值得回看的内容。</p>
+        </article>
+        <article class="card">
+          <span class="num">D</span>
+          <h3>官方公告与更新记录</h3>
+          <p>任何平台都会持续迭代。天噜啦最新官网会在公告区说明重要调整，包括入口变更、功能上线与体验优化。</p>
+          <p>建议将官网首页加入浏览器书签，定期查看公告。这样在页面版本更新时，能在第一时间获知变化，不必依赖外部渠道的消息。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">官方动态</span>
+        <h2 id="newsTitle">天噜啦最新官网动态与平台资讯</h2>
+        <p>以下内容围绕天噜啦平台入口、版本更新与使用体验展开。你可以通过标签筛选或搜索框快速定位感兴趣的资讯，也可以对内容点赞、收藏，方便下次继续阅读。</p>
+      </div>
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="资讯标签筛选">
+          <button class="filter-btn active" data-filter="all">全部</button>
+          <button class="filter-btn" data-filter="entry">入口公告</button>
+          <button class="filter-btn" data-filter="update">版本更新</button>
+          <button class="filter-btn" data-filter="guide">使用技巧</button>
+        </div>
+        <div class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.2-3.2"/></svg>
+          <input type="search" id="newsSearch" placeholder="搜索官方动态，如“入口”" aria-label="搜索官方动态">
+        </div>
+      </div>
+      <div class="news-grid" id="newsGrid">
+
+        <article class="news-card" data-tag="entry" data-keywords="入口 官网 域名 公告">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=700&q=70" alt="天噜啦最新官网入口公告页面展示，屏幕上是官方域名与入口提示" width="700" height="394" loading="lazy">
+          <div class="news-body">
+            <div class="meta"><span>入口公告</span><span>2026-12-01</span></div>
+            <h3>天噜啦最新官网入口页面完成一轮信息梳理</h3>
+            <p>官网首页对入口说明文字进行了重排，访问规则、适用场景与注意事项集中呈现，减少用户在多个页面之间跳转确认的成本。</p>
+            <div class="news-actions">
+              <button class="action-btn like-btn" aria-pressed="false">👍 <span class="like-count">128</span></button>
+              <button class="action-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="action-btn copy-btn" data-url="https://www.tianlula.example.com/#news">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="update" data-keywords="版本 更新 优化 体验">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="天噜啦平台版本更新讨论场景，团队成员核对更新内容清单" width="700" height="394" loading="lazy">
+          <div class="news-body">
+            <div class="meta"><span>版本更新</span><span>2026-11-26</span></div>
+            <h3>天噜啦近期体验优化：加载速度与页面结构同步调整</h3>
+            <p>本次优化重点在首屏加载与信息层级。官网首页在弱网环境下的可读性有所提升，导航与正文之间的区分更加明确。</p>
+            <div class="news-actions">
+              <button class="action-btn like-btn" aria-pressed="false">👍 <span class="like-count">96</span></button>
+              <button class="action-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="action-btn copy-btn" data-url="https://www.tianlula.example.com/#news">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="guide" data-keywords="技巧 使用 收藏 搜索">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=70" alt="天噜啦使用技巧演示，笔记本屏幕上展示收藏与搜索功能" width="700" height="394" loading="lazy">
+          <div class="news-body">
+            <div class="meta"><span>使用技巧</span><span>2026-11-18</span></div>
+            <h3>用好收藏与搜索：让天噜啦官网首页更好用的小方法</h3>
+            <p>把常看的内容加入收藏，再用搜索框按关键词快速筛出目标资讯，是在官网首页高效获取信息的两个实用习惯。</p>
+            <div class="news-actions">
+              <button class="action-btn like-btn" aria-pressed="false">👍 <span class="like-count">74</span></button>
+              <button class="action-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="action-btn copy-btn" data-url="https://www.tianlula.example.com/#news">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="entry" data-keywords="入口 安全 防伪 核对">
+          <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=700&q=70" alt="天噜啦最新官网安全提示，用户核对官方入口信息" width="700" height="394" loading="lazy">
+          <div class="news-body">
+            <div class="meta"><span>入口公告</span><span>2026-11-09</span></div>
+            <h3>如何核对天噜啦官方入口：三个简单步骤</h3>
+            <p>先看域名，再看页面标识，最后核对公告是否一致。三步都不难，但能有效减少误入非官方页面的情况。</p>
+            <div class="news-actions">
+              <button class="action-btn like-btn" aria-pressed="false">👍 <span class="like-count">143</span></button>
+              <button class="action-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="action-btn copy-btn" data-url="https://www.tianlula.example.com/#news">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="update" data-keywords="移动端 响应式 适配">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=700&q=70" alt="天噜啦官网移动端显示效果，手机上浏览官网首页" width="700" height="394" loading="lazy">
+          <div class="news-body">
+            <div class="meta"><span>版本更新</span><span>2026-10-30</span></div>
+            <h3>移动端阅读体验说明：官网首页在手机上的呈现方式</h3>
+            <p>官网首页采用移动端优先的排版策略，导航可折叠，正文以单列呈现，图片随容器等比缩放，保证小屏阅读不拥挤。</p>
+            <div class="news-actions">
+              <button class="action-btn like-btn" aria-pressed="false">👍 <span class="like-count">61</span></button>
+              <button class="action-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="action-btn copy-btn" data-url="https://www.tianlula.example.com/#news">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="guide" data-keywords="常见问题 客服 反馈">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=700&q=70" alt="天噜啦官方客服与用户沟通场景，解答官网使用问题" width="700" height="394" loading="lazy">
+          <div class="news-body">
+            <div class="meta"><span>使用技巧</span><span>2026-10-21</span></div>
+            <h3>遇到访问问题怎么办：联系天噜啦官方的正确方式</h3>
+            <p>先查阅常见问题，再通过官网登记的联系渠道反馈。描述清楚页面情况与设备环境，可以帮助官方更快定位问题。</p>
+            <div class="news-actions">
+              <button class="action-btn like-btn" aria-pressed="false">👍 <span class="like-count">88</span></button>
+              <button class="action-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="action-btn copy-btn" data-url="https://www.tianlula.example.com/#news">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的官方动态，换个关键词或切换标签试试。</p>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">使用指南</span>
+        <h2 id="guideTitle">从打开天噜啦最新官网到完成一次完整操作</h2>
+        <p>下面把典型使用路径拆成几步。每一步只讲关键点，不绕弯子。如果你已经熟悉天噜啦平台入口，可以直接跳到常见问题区域。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <h3>四步上手天噜啦官网首页</h3>
+          <ul class="about-list">
+            <li><span class="check">✔</span><span><strong>第一步，确认入口。</strong>在浏览器地址栏核对官方域名，进入天噜啦最新官网首页，留意页面顶部导航与公告区是否一致。</span></li>
+            <li><span class="check">✔</span><span><strong>第二步，浏览板块。</strong>按需查看核心服务、官方动态与使用指南。官方动态支持标签筛选与关键词搜索，能快速缩小范围。</span></li>
+            <li><span class="check">✔</span><span><strong>第三步，收藏与标记。</strong>对值得回看的资讯点击收藏，对认可的公告点个赞。收藏状态会以明显的按钮样式变化反馈给你。</span></li>
+            <li><span class="check">✔</span><span><strong>第四步，反馈问题。</strong>若页面表现异常，可通过联系官方区域登记的渠道提交说明，或直接使用本页的反馈入口。</span></li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=760&q=70" alt="天噜啦平台使用指南示意，团队一起查看官网信息与操作流程" width="760" height="520" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center;">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于天噜啦最新官网的高频疑问</h2>
+        <p>以下问题整理自用户反馈与官方说明，点击标题即可展开查看。若仍有疑问，欢迎通过联系官方区域与我们沟通。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天噜啦最新官网是唯一的官方入口吗？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>天噜啦最新官网是平台对外统一发布入口信息的位置。页面公告区会说明当前适用的官方入口与访问方式。建议以官网首页展示的信息为准，不轻信来路不明的转发链接。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断自己访问的是不是天噜啦官方页面？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>可以从三点核对：一是浏览器地址栏显示的域名是否与官网公布的一致；二是页面顶部标识与导航是否完整；三是公告内容与官网动态是否对得上。三点一致时，可信度较高。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">官网首页的资讯多久更新一次？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>官方动态会随平台调整节奏更新。有入口变化或版本优化时，通常会在较短时间内发布说明。日常使用中，可定期回访官网首页查看最新公告。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在手机上访问天噜啦最新官网体验如何？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>官网首页采用响应式设计，移动端导航可折叠，正文以单列阅读为主。图片随屏幕宽度等比缩放，避免出现横向滚动条。小屏下按钮尺寸也做了适当放大，便于点击。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞需要登录吗？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>本页的收藏与点赞交互用于标记内容，按钮状态会即时变化并给出提示。若需跨设备同步收藏记录，建议在使用平台服务时保持同一账号登录状态。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">联系官方</span>
+        <h2 id="contactTitle">与天噜啦官方取得联系</h2>
+        <p>官方信息以天噜啦最新官网发布为准。若你有使用疑问、内容建议或合作意向，可通过以下方式联系。我们会按登记顺序处理，并尽量给出清晰的回复。</p>
+      </div>
+      <div class="grid-2">
+        <div class="contact-card">
+          <h3>官方联系渠道</h3>
+          <div class="contact-row"><span>官方邮箱</span><span>service@tianlula.example.com</span></div>
+          <div class="contact-row"><span>合作咨询</span><span>partner@tianlula.example.com</span></div>
+          <div class="contact-row"><span>问题反馈</span><span>官网首页反馈入口</span></div>
+          <div class="contact-row"><span>信息更新</span><span>2026-12-03</span></div>
+          <div class="btn-row" style="margin-top:1.2rem;">
+            <button class="btn btn-primary" id="feedbackOpen">提交反馈</button>
+            <button class="btn btn-ghost" id="shareBtn">分享官网首页</button>
+          </div>
+        </div>
+        <div class="contact-card">
+          <h3>反馈前可以先做的事</h3>
+          <p>请先确认浏览器版本是否较新，并尝试刷新页面。若问题与入口相关，请对照官网公告区核对域名。描述问题时，附上设备型号、浏览器名称与出现问题的页面位置，能帮助官方更快复现。</p>
+          <p>我们重视每一条反馈。对于合理的建议，平台会在后续版本评估中纳入考虑，并在官网动态中同步进展。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>天噜啦</h3>
+        <p>天噜啦最新官网，集中发布平台入口、官方动态与使用说明。页面信息以官网首页展示为准，建议收藏本页以便随时查阅。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul class="footer-links">
+          <li><a href="#intro">平台概览</a></li>
+          <li><a href="#services">核心服务</a></li>
+          <li><a href="#news">官方动态</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>常见入口</h3>
+        <ul class="footer-links">
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系官方</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>官方说明</h3>
+        <ul class="footer-links">
+          <li><a href="#news">入口公告</a></li>
+          <li><a href="#news">版本更新</a></li>
+          <li><a href="#contact">问题反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天噜啦最新官网 · 官方信息发布页</span>
+      <span>页面内容更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="feedbackTitle">
+  <div class="modal">
+    <button class="modal-close" id="feedbackClose" aria-label="关闭反馈弹窗">×</button>
+    <h3 id="feedbackTitle">提交问题反馈</h3>
+    <p>请简要描述你遇到的问题，官方会根据信息进行核查。</p>
+    <div class="form-row">
+      <label for="fbContact">联系方式（选填）</label>
+      <input type="text" id="fbContact" placeholder="邮箱或其他联系方式">
+    </div>
+    <div class="form-row">
+      <label for="fbContent">问题描述</label>
+      <textarea id="fbContent" placeholder="例如：在手机浏览器打开官网首页时，某个板块显示不完整……"></textarea>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="feedbackCancel">取消</button>
+      <button class="btn btn-primary" id="feedbackSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '× 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  function setActive(id){
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var sections = ['intro','services','news','guide','faq','contact'].map(function(id){return document.getElementById(id);}).filter(Boolean);
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ setActive(en.target.id); }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var countEl = likeBtn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      toast(liked ? '已点赞这条官方动态' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏，可稍后回看' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var url = copyBtn.getAttribute('data-url') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          toast('链接已复制到剪贴板');
+        }).catch(function(){
+          toast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+      return;
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var newsSearch = document.getElementById('newsSearch');
+  var newsCards = Array.prototype.slice.call(document.querySelectorAll('#newsGrid .news-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (newsSearch.value || '').trim().toLowerCase();
+    var visible = 0;
+    newsCards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var tagOk = currentFilter === 'all' || tag === currentFilter;
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  newsSearch.addEventListener('input', applyFilter);
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var answer = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-a').style.maxHeight = null;
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        answer.style.maxHeight = null;
+        btn.setAttribute('aria-expanded','false');
+      } else {
+        item.classList.add('open');
+        answer.style.maxHeight = answer.scrollHeight + 40 + 'px';
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 反馈弹窗 */
+  var feedbackModal = document.getElementById('feedbackModal');
+  function openModal(){ feedbackModal.classList.add('show'); document.getElementById('fbContent').focus(); }
+  function closeModal(){ feedbackModal.classList.remove('show'); }
+  document.getElementById('feedbackOpen').addEventListener('click', openModal);
+  document.getElementById('feedbackClose').addEventListener('click', closeModal);
+  document.getElementById('feedbackCancel').addEventListener('click', closeModal);
+  feedbackModal.addEventListener('click', function(e){ if(e.target === feedbackModal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('feedbackSubmit').addEventListener('click', function(){
+    var content = document.getElementById('fbContent').value.trim();
+    if(!content){
+      toast('请先填写问题描述再提交');
+      return;
+    }
+    closeModal();
+    document.getElementById('fbContent').value = '';
+    document.getElementById('fbContact').value = '';
+    toast('反馈已提交，感谢你的说明');
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var shareUrl = location.href.split('#')[0];
+    if(navigator.share){
+      navigator.share({title:'天噜啦最新官网', text:'天噜啦最新官网首页，官方入口与动态信息发布页。', url:shareUrl})
+        .catch(function(){});
+    } else if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(shareUrl).then(function(){ toast('分享链接已复制，可发送给朋友'); })
+        .catch(function(){ toast('分享链接：' + shareUrl); });
+    } else {
+      toast('分享链接：' + shareUrl);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
